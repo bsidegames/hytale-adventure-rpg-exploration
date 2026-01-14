@@ -1,0 +1,35 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Gather Essentials",
+  "DescriptionId": "Gather basic materials to get started.",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Gather",
+          "DescriptionId": "2 Rubble",
+          "BlockTagOrItemId": { "BlockTag": "Rubble" },
+          "Count": 2
+        },
+        {
+          "Type": "Gather",
+          "DescriptionId": "2 Plant Fibers",
+          "BlockTagOrItemId": { "ItemId": "Ingredient_Fibre" },
+          "Count": 2
+        },
+        {
+          "Type": "Gather",
+          "DescriptionId": "2 Sticks",
+          "BlockTagOrItemId": { "ItemId": "Ingredient_Stick" },
+          "Count": 2
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 25
+    }
+  ]
+}

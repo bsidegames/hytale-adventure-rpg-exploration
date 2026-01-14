@@ -1,0 +1,27 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Warrior Bounty",
+  "DescriptionId": "A dangerous Trork Warrior threatens the area. Eliminate the threat.",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Bounty",
+          "DescriptionId": "Defeat the Trork Warrior",
+          "NpcId": "Trork_Warrior",
+          "WorldLocationCondition": {
+            "Type": "LocationRadius",
+            "MinRadius": 15,
+            "MaxRadius": 40
+          }
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 100
+    }
+  ]
+}

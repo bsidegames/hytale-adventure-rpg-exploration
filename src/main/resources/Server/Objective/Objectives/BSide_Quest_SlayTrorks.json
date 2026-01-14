@@ -1,0 +1,27 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Trork Trouble",
+  "DescriptionId": "A Trork has been spotted nearby. Hunt it down!",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Bounty",
+          "DescriptionId": "Slay the Trork",
+          "NpcId": "Trork_Sentry",
+          "WorldLocationCondition": {
+            "Type": "LocationRadius",
+            "MinRadius": 10,
+            "MaxRadius": 25
+          }
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 50
+    }
+  ]
+}

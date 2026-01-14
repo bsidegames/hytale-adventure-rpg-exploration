@@ -1,0 +1,35 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Crafting Basics - Workbench",
+  "DescriptionId": "Craft a workbench to unlock more recipes.",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Gather",
+          "DescriptionId": "4 Tree Trunks",
+          "BlockTagOrItemId": { "ItemId": "Wood_Oak_Trunk" },
+          "Count": 4
+        },
+        {
+          "Type": "Gather",
+          "DescriptionId": "3 Stones",
+          "BlockTagOrItemId": { "ItemId": "Rubble_Stone" },
+          "Count": 3
+        },
+        {
+          "Type": "Craft",
+          "DescriptionId": "Craft a Workbench",
+          "ItemId": "Bench_WorkBench",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 25
+    }
+  ]
+}

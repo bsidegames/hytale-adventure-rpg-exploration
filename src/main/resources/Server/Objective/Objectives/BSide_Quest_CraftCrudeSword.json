@@ -1,0 +1,41 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Crafting Basics - Crude Sword",
+  "DescriptionId": "Craft a crude sword to defend yourself.",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Gather",
+          "DescriptionId": "Gather 2 Rubble",
+          "BlockTagOrItemId": { "BlockTag": "Rubble" },
+          "Count": 2
+        },
+        {
+          "Type": "Gather",
+          "DescriptionId": "Gather 2 Plant Fibers",
+          "BlockTagOrItemId": { "ItemId": "Ingredient_Fibre" },
+          "Count": 2
+        },
+        {
+          "Type": "Gather",
+          "DescriptionId": "Gather 2 Sticks",
+          "BlockTagOrItemId": { "ItemId": "Ingredient_Stick" },
+          "Count": 2
+        },
+        {
+          "Type": "Craft",
+          "DescriptionId": "Craft a Crude Sword",
+          "ItemId": "Weapon_Sword_Crude",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 50
+    }
+  ]
+}

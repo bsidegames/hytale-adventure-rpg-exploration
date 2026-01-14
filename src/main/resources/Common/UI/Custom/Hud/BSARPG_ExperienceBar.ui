@@ -1,0 +1,24 @@
+Group {
+  Anchor: (Bottom: 135, Width: 590, Height: 24);
+  LayoutMode: Top;
+
+  Label #ExperienceLabel {
+    Text: "Lv 1";
+    Style: (FontSize: 11, TextColor: #FFFFFF, Alignment: Center, VerticalAlignment: Center);
+    Anchor: (Height: 14);
+  }
+
+  Group {
+    Anchor: (Height: 10);
+    Background: "../Common/ProgressBar.png";
+
+    ProgressBar #ExperienceProgressBar {
+      BarTexturePath: "../Common/ProgressBarFill.png";
+      EffectTexturePath: "../Common/ProgressBarEffect.png";
+      EffectWidth: 102;
+      EffectHeight: 58;
+      EffectOffset: 74;
+      Value: 0.0;
+    }
+  }
+}

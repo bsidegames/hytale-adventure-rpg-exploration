@@ -1,0 +1,9 @@
+{
+  "Category": "BSideQuests",
+  "ObjectiveIds": [
+    "BSide_Quest_GatherEssentials",
+    "BSide_Quest_CraftPickaxe",
+    "BSide_Quest_CraftCrudeSword",
+    "BSide_Quest_CraftWorkbench"
+  ]
+}

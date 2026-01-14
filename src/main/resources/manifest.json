@@ -1,0 +1,21 @@
+{
+  "Group": "BSideAdventureRPG",
+  "Name": "B-Side Adventure RPG Exploration",
+  "Version": "0.1.0",
+  "Description": "An exploratory showcase of Hytale modding concepts through RPG mechanics",
+  "Authors": [
+    {
+      "Name": "B-Side Games GmbH",
+      "Url": "https://bsidegames.com"
+    }
+  ],
+  "Website": "https://github.com/bsidegames/hytale-adventure-rpg-exploration",
+  "Main": "com.bsidegames.adventurerpg.BSideAdventureRPG",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {
+    "Hytale:Objectives": "*"
+  },
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true
+}

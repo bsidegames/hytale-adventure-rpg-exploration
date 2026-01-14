@@ -1,0 +1,15 @@
+# B-Side Adventure RPG - Objective Translations
+# Path: Server/Languages/en-US/server/objectives.lang
+# Keys get prefixed with "server.objectives." automatically
+
+# Gather Dirt Quest
+BSide_Quest_GatherDirt.title = Gather Resources
+BSide_Quest_GatherDirt.desc = Collect some basic materials to get started.
+
+# Slay Trorks Quest
+BSide_Quest_SlayTrorks.title = Trork Trouble
+BSide_Quest_SlayTrorks.desc = A Trork has been spotted nearby. Hunt it down!
+
+# Bounty Hunt Quest
+BSide_Quest_BountyHunt.title = Warrior Bounty
+BSide_Quest_BountyHunt.desc = A dangerous Trork Warrior threatens the area. Eliminate the threat.

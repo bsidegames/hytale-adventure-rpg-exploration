@@ -1,0 +1,31 @@
+# Build outputs
+.gradle/
+build/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Build infrastructure (keep simple for distribution)
+buildSrc/
+.github/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.vscode/
+
+# Runtime/testing
+run/
+libs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+.gitattributes
+*.log
+*.tmp
+*.bak

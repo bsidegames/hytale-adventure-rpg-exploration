@@ -1,0 +1,103 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  // Navigation Bar
+  Group {
+    Anchor: (Height: 40, Top: 0);
+    Background: (Color: #16212f);
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Left: 20, Height: 40);
+
+      MenuItem #NavCharacter {
+        Text: "CHARACTER";
+        Padding: (Horizontal: 20);
+        Style: (
+          Default: (LabelStyle: (FontSize: 14, TextColor: #FFFFFF, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true))
+        );
+      }
+
+      MenuItem #NavTalents {
+        Text: "TALENTS";
+        Padding: (Horizontal: 20);
+        Style: (
+          Default: (LabelStyle: (FontSize: 14, TextColor: #7c8b99, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true)),
+          Hovered: (LabelStyle: (FontSize: 14, TextColor: #FFFFFF, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true))
+        );
+      }
+
+      MenuItem #NavProfessions {
+        Text: "PROFESSIONS";
+        Padding: (Horizontal: 20);
+        Style: (
+          Default: (LabelStyle: (FontSize: 14, TextColor: #7c8b99, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true)),
+          Hovered: (LabelStyle: (FontSize: 14, TextColor: #FFFFFF, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true))
+        );
+      }
+
+      MenuItem #NavAchievements {
+        Text: "ACHIEVEMENTS";
+        Padding: (Horizontal: 20);
+        Style: (
+          Default: (LabelStyle: (FontSize: 14, TextColor: #7c8b99, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true)),
+          Hovered: (LabelStyle: (FontSize: 14, TextColor: #FFFFFF, VerticalAlignment: Center, RenderUppercase: true, RenderBold: true))
+        );
+      }
+    }
+  }
+
+  $C.@Container {
+    Anchor: (Width: 700, Height: 500, Top: 50);
+
+    #Title {
+      Group {
+        $C.@Title {
+          @Text = "Character Stats";
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+
+      Label #LevelValue {
+        Text: "Level: 1";
+        Style: (FontSize: 18, TextColor: #FFFFFF, RenderBold: true);
+        Anchor: (Height: 28);
+      }
+
+      Label #XpValue {
+        Text: "XP: 0 / 25";
+        Style: (FontSize: 14, TextColor: #96a9be);
+        Anchor: (Height: 22);
+      }
+
+      Label #TotalXpValue {
+        Text: "Total XP: 0";
+        Style: (FontSize: 14, TextColor: #96a9be);
+        Anchor: (Height: 22);
+      }
+
+      Label #HealthValue {
+        Text: "Health: 100 / 100";
+        Style: (FontSize: 14, TextColor: #e05050);
+        Anchor: (Height: 22, Top: 12);
+      }
+
+      Label #StaminaValue {
+        Text: "Stamina: 100 / 100";
+        Style: (FontSize: 14, TextColor: #50e050);
+        Anchor: (Height: 22);
+      }
+
+      Label #ManaValue {
+        Text: "Mana: 100 / 100";
+        Style: (FontSize: 14, TextColor: #5080e0);
+        Anchor: (Height: 22);
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

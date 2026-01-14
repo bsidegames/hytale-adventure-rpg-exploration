@@ -1,0 +1,23 @@
+{
+  "Category": "BSideQuests",
+  "TitleId": "Crafting Basics - Pickaxe",
+  "DescriptionId": "Craft a pickaxe to mine stone and ore.",
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "Craft",
+          "DescriptionId": "Craft a Pickaxe",
+          "ItemId": "Tool_Pickaxe_Crude",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveExperience",
+      "Amount": 25
+    }
+  ]
+}
