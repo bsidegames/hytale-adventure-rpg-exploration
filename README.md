@@ -102,6 +102,18 @@ src/main/resources/
 }
 ```
 
+## Known Issues
+
+**Bounty tasks in questlines**: When a Bounty objective completes and the next objective is also a Bounty, the server crashes with:
+```
+IllegalStateException: Store is currently processing!
+```
+
+This is a Hytale bug - the system tries to spawn the next NPC during ECS processing. **Workaround**: Don't have consecutive Bounty objectives, or put non-spawning objectives (Gather) between them.
+
+## Open Questions
+I was not able to figure out yet, if we can indeed modify/overwrite existing UI without CustomUI on top.
+
 ## Contributing
 
 Contributions welcome! This is a learning resource - feel free to:
